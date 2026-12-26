@@ -27,3 +27,9 @@ nav ul{
   list-style: none;
   padding: 0;
 }
+
+@media (min-width: 900px) {
+  nav ul {
+    flex-direction: row;
+  }
+}
